@@ -56,4 +56,4 @@ For deployment, database setup, and API routes, see [the deployment guide](docs/
 
 ## Licensing
 
-No project-level license file is present in this repository. Existing third-party dependency license metadata is retained in `app/frontend/package-lock.json`; verify and add the appropriate project license before redistributing TipTop.
+TipTop is distributed under the MIT License; see [LICENSE](LICENSE). Existing third-party dependency license metadata is retained in `app/frontend/package-lock.json`.
